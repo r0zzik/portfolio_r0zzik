@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <title>Серкиз Роза - Фронтенд</title>
+    <title>Серкиз Роза - Фронтенд-разработчик</title>
 </head>
 <body class="overflow-x-hidden">
 
@@ -155,7 +155,7 @@
         <!-- СЕКЦИЯ ПРОЕКТЫ -->
         <section id="projects" class="scroll-mt-28 md:scroll-mt-36 border border-white/50 rounded-2xl md:rounded-3xl shadow-md px-4 md:px-12 py-12 md:py-18 max-w-screen-xl mx-auto w-full">
             <!-- Шапка и навигация проектов -->
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 mb-8">
                 <h2 class="text-3xl md:text-4xl font-bold text-slate-600">Проекты</h2>
                 <!-- Фильтры -->
                 <div class="flex flex-wrap gap-2">
@@ -316,6 +316,61 @@
                                         </span> -->
                                     </a>
                                     <a href="https://github.com/r0zzik/tailwind-landing-it-callback.git" class="relative group/code inline-flex items-center pr-4 pl-3.5 py-2 gap-2 rounded-full text-sm font-medium bg-white/60 text-slate-700 border border-white shadow-sm hover:shadow-xl hover:scale-105 transition-all duration-300" target="_blank" rel="noopener noreferrer">
+                                        <div class="flex justify-center items-center w-6 h-6 border border-white rounded-full shrink-0">
+                                            <img src="./src/images/GitHub.png" alt="" class="w-full h-full rounded-full object-cover">
+                                        </div>
+                                        Код 
+                                        <span class="text-lg leading-none"> &nearr;</span>
+                                        <!-- Тултип -->
+                                        <!-- <span class="pointer-events-none absolute -top-3 left-3/4 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-500 px-1 py-0.5 text-xs text-white opacity-0 shadow transition-opacity group-hover/code:opacity-60 z-10">
+                                            Перейти
+                                        </span> -->
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- КАРТОЧКА ПОГОДА -->
+                <article id="project-weather" data-tags="html css js" class="scroll-mt-58 md:scroll-mt-72 group flex flex-col rounded-2xl border border-white/50 bg-white/40 backdrop-blur-md shadow-sm overflow-hidden hover:shadow-xl hover:scale-105 transition-transform duration-300 min-w-0">
+                    <!-- Картинка (ссылка на демо) -->
+                    <a href="https://r0zzik.github.io/weather-app/" class="block aspect-[4/3] w-full overflow-hidden bg-slate-200" target="_blank" rel="noopener noreferrer">
+                        <!-- Скриншот проекта -->
+                        <img src="./src/images/projects/Weather-app.jpg" alt="Скриншот проекта" class="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105">
+                    </a>
+                    <!-- Контент карточки -->
+                    <div class="flex flex-col justify-beetween flex-1 p-4">
+                        <!-- Шапка карточки -->
+                        <div>
+                            <h4 class="text-slate-600 uppercase text-base font-bold leading-tight">Прогноз погоды</h4>
+                            <p class="text-slate-400 text-xs leading-tight whitespace-nowrap mb-4">Пет-проект</p>
+                        </div>
+                        <!-- Основной контент карточки -->
+                        <div class="flex flex-col justify-beetween flex-1">
+                            <p class="text-sm text-slate-600 mb-4 flex-1">
+                                Веб-приложение для просмотра погоды в любом городе мира через Open-Meteo API. Реализованы: поиск по названию города, динамическая смена фона под погодные условия, обработка ошибок и сохранение избранных городов в localStorage.
+                            </p>
+                            <!-- Футер карточки -->
+                            <div class="flex flex-col gap-4">
+                            <!-- Теги -->
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="text-sm font-medium text-teal-700">HTML</span>
+                                    <span class="text-sm font-medium text-teal-700">CSS</span>
+                                    <span class="text-sm font-medium text-teal-700">JS</span>
+                                    <span class="text-sm font-medium text-teal-700">API</span>
+                                </div>
+                                <!-- Ссылки -->
+                                <div class="flex items-center gap-4 mt-auto">
+                                    <a href="https://r0zzik.github.io/weather-app/" class="relative group/demo inline-flex items-center px-4 py-2.5 gap-2 rounded-full text-sm font-medium bg-teal-50 text-teal-700 border border-teal-200 hover:shadow-xl hover:scale-105 transition-transform duration-300" target="_blank" rel="noopener noreferrer">
+                                        Демо 
+                                        <span class="text-base leading-none"> &nearr;</span>
+                                        <!-- Тултип -->
+                                        <!-- <span class="pointer-events-none absolute -top-3 left-1/3 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-500 px-1 py-0.5 text-xs text-white opacity-0 shadow transition-opacity group-hover/demo:opacity-60 z-10">
+                                            Перейти
+                                        </span> -->
+                                    </a>
+                                    <a href="https://github.com/r0zzik/weather-app.git" class="relative group/code inline-flex items-center pr-4 pl-3.5 py-2 gap-2 rounded-full text-sm font-medium bg-white/60 text-slate-700 border border-white shadow-sm hover:shadow-xl hover:scale-105 transition-all duration-300" target="_blank" rel="noopener noreferrer">
                                         <div class="flex justify-center items-center w-6 h-6 border border-white rounded-full shrink-0">
                                             <img src="./src/images/GitHub.png" alt="" class="w-full h-full rounded-full object-cover">
                                         </div>
